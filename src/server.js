@@ -19,6 +19,9 @@ try {
 const app = express();
 const PORTA = process.env.PORT ?? 3000;
 
+import cors from 'cors';    
+
+app.use(cors());
 app.use(express.json());
 
 app.get("/", (req, res) => {
