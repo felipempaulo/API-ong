@@ -1,6 +1,7 @@
 import './chamada.css'
 
-function Chamada() {
+function Chamada({ onNavigate }) {
+  
   return (
     <section className="chamada">
 
@@ -16,6 +17,10 @@ function Chamada() {
       <a href="#campanhas" className="chamada-botao">
         Comece a doar agora →
       </a>
+
+      <button onClick={() => onNavigate('nova-campanha')}>
+        Cadastrar campanha
+      </button>
 
     </section>
   )

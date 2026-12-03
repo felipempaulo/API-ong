@@ -7,6 +7,7 @@ import Rodape from './componentes/rodape/Rodape.jsx'
 import Sobre from './componentes/sobre/Sobre.jsx'
 import Login from './componentes/login/login.jsx'
 import Cadastro from './componentes/cadastro/Cadastro.jsx'
+import CadastroCampanha from './componentes/cadastroCampanha/CadastroCampanha.jsx'
 
 import { useState } from 'react'
 import './App.css'
@@ -23,6 +24,10 @@ export default function App() {
     return <Cadastro onNavigate={setPagina} />
   }
 
+  if (pagina === 'nova-campanha') {
+  return <CadastroCampanha />
+  }
+
   return (
     <>
       <Cabecalho onNavigate={setPagina} />
@@ -31,7 +36,7 @@ export default function App() {
         <Beneficios />
         <Campanhas />
         <Sobre />
-        <Chamada />
+        <Chamada onNavigate={setPagina} />
       </main>
       <Rodape />
     </>
